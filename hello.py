@@ -6,4 +6,5 @@ for i in range(1,x):
         print("*",end =" ")
     print(" ")
 print("pattern made successfully")
-
+print("sabki ma ka bhosda ")
+print("alien madarchod")
