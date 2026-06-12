@@ -8,3 +8,4 @@ for i in range(1,x):
 print("pattern made successfully")
 print("sabki ma ka bhosda ")
 print("alien madarchod")
+git
